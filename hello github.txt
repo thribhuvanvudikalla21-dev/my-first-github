@@ -1,1 +1,3 @@
 hello github
+cd C:\Users\v.thribhuvan\OneDrive\Desktop\my-first-github
+
